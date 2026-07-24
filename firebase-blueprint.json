@@ -1,0 +1,45 @@
+{
+  "entities": {
+    "cases": {
+      "title": "Optometry Clinical Cases",
+      "description": "Collection of patient clinical cases and EMR records shared in real-time across optometry practice.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" },
+        "patient": { "type": "object" },
+        "chiefComplaint": { "type": "object" },
+        "ocularHistory": { "type": "object" },
+        "medicalHistory": { "type": "object" },
+        "visualAcuity": { "type": "object" },
+        "refraction": { "type": "object" },
+        "binocularVision": { "type": "object" },
+        "anteriorSegment": { "type": "object" },
+        "posteriorSegment": { "type": "object" },
+        "specialTests": { "type": "object" },
+        "assessment": { "type": "object" },
+        "ddxSuggestions": { "type": "array" },
+        "management": { "type": "object" },
+        "followUp": { "type": "object" },
+        "generatedReport": { "type": "string" }
+      },
+      "required": ["id", "createdAt", "updatedAt"]
+    },
+    "users": {
+      "title": "User Accounts",
+      "description": "User accounts for practitioner directory and approval tracking.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "isApproved": { "type": "boolean" },
+        "passcodeUsed": { "type": "string" },
+        "deviceId": { "type": "string" }
+      },
+      "required": ["id", "name", "email"]
+    }
+  }
+}
